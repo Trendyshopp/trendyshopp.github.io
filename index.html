@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#172554">
 <title>Trendy — Online Shopping</title>
+<meta name="description" content="Trendy: shop fashion, electronics and home products online. Order easily on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trendy — Online Shopping">
+<meta property="og:description" content="Shop fashion, electronics and home products. Order easily on WhatsApp.">
 <style>
 :root{--navy:#3b0764;--blue:#7c3aed;--yellow:#e9d5ff;--bg:#f3f5f9;--text:#172033;--muted:#64748b}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -64,6 +68,8 @@ header{background:var(--navy);color:white;box-shadow:0 2px 8px #0002;flex:none}
 .trust div{background:white;border:1px solid #e4e8f0;border-radius:11px;padding:14px 8px;text-align:center;font-size:13px;font-weight:bold}.trust span{display:block;font-size:26px;margin-bottom:6px}
 footer{background:#240046;color:#dbeafe;text-align:center;padding:22px 15px;font-size:13px}
 footer a{color:#e9d5ff}
+.finfo{max-width:760px;margin:0 auto 18px;display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left;font-size:13px;line-height:1.5;color:#e9d5ff}.finfo b{display:block;color:white;margin-bottom:4px;font-size:14px}
+@media(max-width:560px){.finfo{grid-template-columns:1fr}}
 .fly-img{position:fixed;z-index:99;pointer-events:none;border-radius:12px;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s ease;box-shadow:0 8px 24px #0003}
 
 /* ---------- Shared cards / bars ---------- */
@@ -135,7 +141,12 @@ footer a{color:#e9d5ff}
       <div class="sectionhead" id="gridHead"><h2 id="heading">Popular products</h2></div>
       <div class="grid" id="products"></div>
     </main>
-    <footer>© <span id="year"></span> Trendy. Shop smart, live trendy.<span id="support"></span></footer>
+    <footer>
+      <div class="finfo">
+        <div><b>How to order</b>Add items to your cart, place your order on WhatsApp and we will confirm it with you.</div>
+        <div><b>Help &amp; returns</b>If there is any problem with your order, message us on WhatsApp with your order details and photos.</div>
+      </div>
+      © <span id="year"></span> Trendy. Shop smart, live trendy.<span id="support"></span></footer>
   </div>
 </div>
 
@@ -190,10 +201,10 @@ footer a{color:#e9d5ff}
    STORE SETTINGS — you only edit these two lines (once)
    ===================================================================== */
 // 1) Your WhatsApp number: country code + number, no "+" sign. Example: 919876543210
-const STORE_WHATSAPP = "91XXXXXXXXXX";
+const STORE_WHATSAPP = "918967558031";
 // 2) Link of your published Google Sheet (File > Share > Publish to web > CSV).
 //    Leave it empty ("") to show the built-in sample products.
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSsLW3iqtduHv5fzOD_6hT3rGSIyy5RwpMRLJQy0aZT99djiw2fDxCsBvDh6eceBOKN3H3QOwtbQeWp/pub?gid=1516219156&single=true&output=csv";
 
 /* ================= Helpers that read the Google Sheet ================= */
 /*PURE-START*/
